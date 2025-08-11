@@ -1,0 +1,33 @@
+{
+  "name": "iperfusion-backend",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "func start",
+    "test": "echo \"No tests yet...\""
+  },
+  "dependencies": {
+    "@azure/cosmos": "^4.4.1",
+    "@azure/functions": "^4.7.2",
+    "@azure/identity": "^4.10.2",
+    "@azure/keyvault-secrets": "^4.10.0",
+    "@azure/search-documents": "^12.1.0",
+    "@azure/service-bus": "^7.9.5",
+    "@azure/storage-blob": "^12.27.0",
+    "axios": "^1.10.0",
+    "azurite": "^3.34.0",
+    "bcrypt": "^6.0.0",
+    "crypto-js": "^4.2.0",
+    "dayjs": "^1.11.13",
+    "dotenv": "^17.2.0",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.2",
+    "nodemailer": "^7.0.5",
+    "openai": "^5.10.2",
+    "parse-multipart": "^1.0.4",
+    "pdf-parse": "^1.1.1",
+    "playwright": "^1.54.1",
+    "xml2js": "^0.6.2"
+  },
+  "main": "src/{index.js,functions/*.js}"
+}
