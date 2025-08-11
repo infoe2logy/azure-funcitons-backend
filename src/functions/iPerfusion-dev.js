@@ -17,7 +17,6 @@ const websiteQueueHandler = require('./BackgroundKnowledgeBaseRefreshFunction/we
 const sitemapQueueHandler = require('./BackgroundKnowledgeBaseRefreshFunction/sitemap-queue-handler');
 const ErrorSendEmail = require('../common/services/error-send-email');
 
-
     function chainMiddleware(middlewares, handler) {
         return middlewares.reduceRight( 
             (next, mw) => (req, ctx) => mw(req, ctx, next),
